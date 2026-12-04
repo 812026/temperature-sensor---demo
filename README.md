@@ -1,5 +1,7 @@
 # Temperature Sensor - HVAC Call Demo
 
+![Arduino and DHT11 on a breadboard](1-breadboard.jpg)
+
 A mini thermostat built with an Arduino and a DHT11 temperature sensor. When the room gets warmer than the target temperature, the Arduino switches on an LED that acts as the "call for cool" signal an air conditioner would receive.
 
 ## Hardware
